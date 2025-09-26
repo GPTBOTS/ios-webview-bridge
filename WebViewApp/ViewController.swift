@@ -15,7 +15,7 @@ class ViewController: UIViewController {
     @IBOutlet weak var goButton: UIButton!
     
     // MARK: - Constants
-    private let baseURL = "https://gptbots-auto.qa.jpushoa.com/space/h5/home"
+    private let baseURL = "https://your-base-url.com/"
     private let defaultAiToken = "YOUR_AI_TOKEN"
     
     // MARK: - Lifecycle
